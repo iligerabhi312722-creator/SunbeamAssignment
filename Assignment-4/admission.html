@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admission | Sunbeam Institute</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">S</span><span>Sunbeam Institute<small>Information Technology</small></span></a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="courses.html">Courses</a>
+        <a href="admission.html" aria-current="page">Admission</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="login.html">Login</a>
+        <a href="registration.html" class="nav-register">Register</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-banner">
+      <div class="container">
+        <p class="kicker">Admissions</p>
+        <h1>Admission enquiry</h1>
+        <p>Choose a learning area and get in touch with the institute about admissions.</p>
+      </div>
+    </section>
+    <div class="container section two-column">
+      <section class="panel">
+        <form action="#form-status" method="get" autocomplete="off">
+          <label for="full-name">Full name</label>
+          <input id="full-name" type="text" required>
+          <label for="email">Email address</label>
+          <input id="email" type="email" required>
+          <label for="phone">Phone number</label>
+          <input id="phone" type="tel" required>
+          <label for="course">Course of interest</label>
+          <select id="course" required>
+            <option value="">Select a course</option>
+            <option>Full Stack Development</option>
+            <option>Java Programming</option>
+            <option>Python Programming</option>
+            <option>Other</option>
+          </select>
+          <label for="address">Address</label>
+          <textarea id="address" rows="4" required></textarea>
+          <button class="button" type="submit">Continue</button>
+        </form>
+        <p id="form-status" class="form-status" role="status">No information was sent. Use the official website to submit an enquiry.</p>
+      </section>
+      <aside class="card"><h2>Admissions guidance</h2><p>For eligibility, batch dates and fees, check the official website or contact the institute directly.</p><a href="contact.html">Contact details →</a></aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Sunbeam Institute of Information Technology</span>
+      <span>Hinjawadi, Pune · Karad, Satara</span>
+      <a href="https://sunbeaminfo.com/">Official website ↗</a>
+    </div>
+  </footer>
+</body>
+</html>
